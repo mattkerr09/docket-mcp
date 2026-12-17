@@ -3,7 +3,7 @@
   "name": "io.github.mattkerr09/docket",
   "title": "Check Engine SEO",
   "description": "SEO audits that run on your computer: score, ranked fixes and AI-search checks. Free to try.",
-  "version": "1.3.170",
+  "version": "1.3.171",
   "websiteUrl": "https://docketseo.app",
   "repository": {
     "url": "https://github.com/mattkerr09/docket-mcp",
@@ -12,24 +12,24 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/mattkerr09/docket-site/releases/download/v1.3.170/Docket-1.3.170-macos.mcpb",
-      "fileSha256": "f5682c82b92cef878576405571ceab4d252a52db64190691133aed91abcb522d",
+      "identifier": "https://github.com/mattkerr09/docket-site/releases/download/v1.3.171/Docket-1.3.171-macos.mcpb",
+      "fileSha256": "03f6ae6d6e41f0f2d69de091d5c4eea1a34dc2abfe369656e1c244540ac77bd2",
       "transport": {
         "type": "stdio"
       }
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/mattkerr09/docket-site/releases/download/v1.3.170/Docket-1.3.170-linux-x86_64.mcpb",
-      "fileSha256": "34e310944c403a5c5370dec4a6e0e45579e2a524306ffe020df37d96b106d8bf",
+      "identifier": "https://github.com/mattkerr09/docket-site/releases/download/v1.3.171/Docket-1.3.171-linux-x86_64.mcpb",
+      "fileSha256": "938fae4a09d4cfd379b6e01334407b43dddc12db1cc79f8d39df1947e690c314",
       "transport": {
         "type": "stdio"
       }
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/mattkerr09/docket-site/releases/download/v1.3.170/Docket-1.3.170-windows-x64.mcpb",
-      "fileSha256": "1c4e669f2dba05ebad2cfa4f5fac0cb9d3a92b488d5d9cda9725d81c88ce6540",
+      "identifier": "https://github.com/mattkerr09/docket-site/releases/download/v1.3.171/Docket-1.3.171-windows-x64.mcpb",
+      "fileSha256": "72b2175b201ad35bb89792e7405837d1462445e74e3967fdd2ecf8c2a59f25bf",
       "transport": {
         "type": "stdio"
       }
