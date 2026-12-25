@@ -4,7 +4,7 @@ Check Engine SEO (formerly Docket SEO) is an SEO audit app that runs on your own
 
 The server is the `docket` command with the argument `mcp`. It talks over stdio, opens no network port, and needs no API key. You install Check Engine SEO, then point your client at the engine.
 
-**Check Engine SEO: 50% off, only $19.50 until December 24, then 33% off, only $26.13 until January 31.** The free version needs no key.
+**Check Engine SEO: 27% off, only $28.47 until January 31.** The free version needs no key.
 
 ## Install Check Engine SEO
 
